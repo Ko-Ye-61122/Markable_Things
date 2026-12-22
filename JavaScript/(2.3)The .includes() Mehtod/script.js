@@ -22,8 +22,23 @@ function changeList() {
 }
 
 btnAdd.addEventListener("click",function() {
-    items.push(input.value.toLowerCase());
-    changeList();
+/*
+Challenge:
+1. Add an if else to the event listener's function.
+2. Only add an item to the shoppingList array if it 
+   is not already in the shoppingList array.
+3. If an item is a duplicate, clear the input field 
+   and log out "no duplicates".
+*/
+    if (items.includes(input.value.toLowerCase())) {
+        input.value = "";
+        console.log("no duplicates");
+    } else {
+        items.push(input.value.toLowerCase());
+        changeList();
+    }
+    // items.push(input.value.toLowerCase());
+    // changeList();
 })
 
 btnDel.addEventListener("click", function(){
