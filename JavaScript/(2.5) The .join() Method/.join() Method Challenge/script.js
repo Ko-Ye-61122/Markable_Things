@@ -23,9 +23,10 @@ const playlistHtml = playlistArr.map(function(track) {
             </div>
         </section>
         `
-})
-                                                            // challenge solution
-document.getElementById('container').innerHTML = playlistHtml.join('')
+}).join('')
+   // challenge solution     
+                                                             // challenge solution
+document.getElementById('container').innerHTML = playlistHtml // .join('') 
 
 
 
