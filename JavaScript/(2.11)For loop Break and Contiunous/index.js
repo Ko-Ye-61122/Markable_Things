@@ -1,3 +1,6 @@
+/*
+  We want to find out how much money was spent in 2023
+*/
 const expensesAndRefunds = [
     { description: 'Groceries', amount: 50, year: 2023 },
     { description: 'Electronics', amount: -30, year: 2023 },
