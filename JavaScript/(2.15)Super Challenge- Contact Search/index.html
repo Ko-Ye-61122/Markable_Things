@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Search</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="contactsData.js" defer></script>
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <main class="search-app">
+        <form id="pattern-search-form" class="search-form">
+            <label for="pattern-search-input">Enter contact name:</label>
+            <div class="search-controls">
+                <input
+                    id="pattern-search-input"
+                    name="contact-name"
+                    type="search"
+                    value="jo"
+                    autocomplete="off"
+                >
+                <button id="pattern-search-submit" type="submit">Search</button>
+            </div>
+        </form>
+
+        <hr class="accent-rule">
+        <section id="contact-display" class="contact-display" aria-live="polite" aria-label="Matching contacts"></section>
+    </main>
+</body>
+</html>
