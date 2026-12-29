@@ -1,4 +1,4 @@
-const contactsArr = [
+export const contactsArr = [
     { name: 'John Smith', email: 'john.smith@gmail.com', phone: '415-792-6341' },
     { name: 'Kofi Mensah', email: 'kofi.mensah@yahoo.com', phone: '233-24-597-1823' },
     { name: 'Jane West', email: 'jane.west@hotmail.com', phone: '310-453-8765' },

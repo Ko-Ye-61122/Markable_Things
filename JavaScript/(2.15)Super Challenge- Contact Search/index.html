@@ -5,22 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact Search</title>
     <link rel="stylesheet" href="index.css">
-    <script src="contactsData.js" defer></script>
-    <script src="index.js" defer></script>
+    <script src="scrimba.js" type="module"></script>
 </head>
 <body>
     <main class="search-app">
         <form id="pattern-search-form" class="search-form">
-            <label for="pattern-search-input">Enter contact name:</label>
+            <label>Enter contact name:</label>
             <div class="search-controls">
-                <input
-                    id="pattern-search-input"
-                    name="contact-name"
-                    type="search"
-                    value="jo"
-                    autocomplete="off"
-                >
-                <button id="pattern-search-submit" type="submit">Search</button>
+                <input id="pattern-search-input" type="text">
+                <button id="pattern-search-submit" type="button">Search</button>
             </div>
         </form>
 
