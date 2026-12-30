@@ -15,6 +15,7 @@ patternSearchSubmit.addEventListener('click', function() {
 })
 
 function findMatchingContacts(contactsArr, pattern){
+    contactDisplay.innerHTML = ''
     const regex = new RegExp(pattern, 'i')
     contactsArr.filter(function(contact) {
         return regex.test(contact.name)
@@ -25,9 +26,19 @@ function findMatchingContacts(contactsArr, pattern){
 }
 
 function renderContact(contactObj) {
-    console.log(contactObj)
+    const { name, email, phone } = contactObj
     const contactCard = document.createElement('aside')
     contactCard.classList.add('contact-card')
+    const nameElem = document.createElement('p')
+    const emailElem = document.createElement('p')
+    const phoneElem = document.createElement('p')
+    nameElem.innerHTML = name
+    emailElem.innerHTML = email
+    phoneElem.innerHTML = phone
+    contactCard.appendChild(nameElem)
+    contactCard.appendChild(emailElem)
+    contactCard.appendChild(phoneElem)
+    contactDisplay.appendChild(contactCard)
 }
 
 /*
