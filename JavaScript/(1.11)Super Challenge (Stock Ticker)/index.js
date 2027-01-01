@@ -18,7 +18,7 @@ import { getStockData } from "./fakeStockAPI.js";
 
 let previousPrice = null;
 
-export function renderStockTicker(stockData) {
+function renderStockTicker(stockData) {
   const stockDisplayName = document.getElementById("name");
   const stockDisplaySymbol = document.getElementById("symbol");
   const stockDisplayPrice = document.getElementById("price");
